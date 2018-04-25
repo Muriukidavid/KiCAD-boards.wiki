@@ -1,0 +1,3 @@
+Welcome to the KiCAD-boards wiki!
+
+This is a project that attempts to compile as many KiCAD example projects as possible. This are projects that I have done myself. They are either geared towards showing how to perform simulation of specific aspects of electronic circuits e.g. BJT characteristics or RC filters, or prototyping printed circuit boards in DIY fashion. I may also upload in here some prototype projects that I have designed to be ordered from professional PCB services like [OSH Park](https://oshpark.com/ "OSH Park website") or [Itead](https://www.itead.cc/ "Itead website")
